@@ -1,5 +1,5 @@
 
-OPCUA needs a database of standard node, they are provided by XML NodeSet files.
+OPCUA needs a database of standard nodes, they are provided by XML NodeSet files.
 To speedup the startup of the client and server, these files are preprocessed
 and stored as term files. The special directory `priv/nodeset/Schema` must
 contain the standard OPCUA node-set definition `Opc.Ua.NodeSet2.Services.xml`,
