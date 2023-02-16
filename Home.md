@@ -1,4 +1,5 @@
 * [How to talk with a server](https://github.com/stritzinger/opcua/wiki/Client-examples)
 * [How to generate new certificates](https://github.com/stritzinger/opcua/blob/master/certificates/README.MD)
 * [How to update the standard nodeset](https://github.com/stritzinger/opcua/wiki/Database)
-* [Current Development State](https://github.com/stritzinger/opcua/wiki/Erlang-OPCUA-Roadmap)
+* [Erlang OPCUA Roadmap](https://github.com/stritzinger/opcua/wiki/Erlang-OPCUA-Roadmap)
+* [Tests against known implementations](https://github.com/stritzinger/opcua/wiki/Tests-against-known-implementations)
