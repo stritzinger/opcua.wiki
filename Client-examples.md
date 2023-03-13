@@ -85,7 +85,7 @@ With array index:
 
 With multidimensional array index:
 
-    `opcua_client:read(Client, {4, <<"OPCUA.array2">>}, {value, [1, 0, 3]}, false).`
+    `opcua_client:write(Client, {4, <<"OPCUA.array2">>}, {value, [1, 0, 3]}, false).`
 
 With expanded arrays of structs (server dependent):
 
